@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Glow Beauty</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body {
+    margin:0;
+    font-family: "Segoe UI", sans-serif;
+    background:#fff;
+}
+header {
+    background: linear-gradient(to right, #ff4fa0, #ff9acb);
+    padding:30px;
+    text-align:center;
+    color:white;
+}
+header h1 { font-size:40px; margin:0; }
+header p { font-size:18px; }
+
+.btn {
+    display:inline-block;
+    padding:12px 25px;
+    background:#fff;
+    color:#ff4fa0;
+    text-decoration:none;
+    border-radius:30px;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+.container {
+    padding:50px 10%;
+}
+
+.section-title {
+    text-align:center;
+    font-size:32px;
+    color:#ff4fa0;
+    margin-bottom:30px;
+}
+
+.products {
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap:25px;
+}
+
+.product {
+    border:1px solid #eee;
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 5px 20px rgba(0,0,0,0.05);
+}
+
+.product img {
+    width:100%;
+    border-radius:10px;
+}
+
+.product h3 {
+    margin:15px 0 5px;
+}
+
+.price {
+    color:#ff4fa0;
+    font-weight:bold;
+    font-size:18px;
+}
+
+.product button {
+    background:#ff4fa0;
+    border:none;
+    padding:10px 20px;
+    color:white;
+    border-radius:20px;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+.why {
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap:20px;
+    text-align:center;
+}
+
+.why div {
+    background:#fff0f7;
+    padding:25px;
+    border-radius:15px;
+    font-size:18px;
+}
+
+footer {
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:30px;
+    margin-top:50px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Glow Beauty</h1>
+    <p>Enhancing Your Natural Glow</p>
+    <a href="#shop" class="btn">Shop Now</a>
+</header>
+
+<div class="container" id="shop">
+    <h2 class="section-title">Best Sellers</h2>
+
+    <div class="products">
+        <div class="product">
+            <img src="assets/radiantglowpremierserum_5_large_default.jpg" alt="Radiant Glow Serum">
+            <h3>Radiant Glow Serum</h3>
+            <p class="price">₵120</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="assets/61G10KYuIBL.jpg" alt="Matte Velvet Lipstick">
+            <h3>Matte Velvet Lipstick</h3>
+            <p class="price">₵80</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="assets/81+u34yw7yL._SL1500_.jpg" alt="Herbal Face Cleanser">
+            <h3>Herbal Face Cleanser</h3>
+            <p class="price">₵95</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="assets/images.jpg" alt="Rose Body Lotion">
+            <h3>Rose Body Lotion</h3>
+            <p class="price">₵110</p>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <h2 class="section-title">Why Choose Us</h2>
+    <div class="why">
+        <div>✔ Original Beauty Products</div>
+        <div>✔ Mobile Money & Card Payments</div>
+        <div>✔ Fast Home Delivery</div>
+        <div>✔ Beauty Consultation Booking</div>
+    </div>
+</div>
+
+<footer>
+    <p>GlowEssence Beauty © 2026</p>
+    <p>Kumasi, Ghana | 123 456 7890</p>
+</footer>
+
+</body>
+</html>
